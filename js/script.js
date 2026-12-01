@@ -36,7 +36,7 @@ function toggleMobileMenu() {
 // FormSubmit requires the recipient to confirm the activation email after the first submission.
 const contactForm = document.querySelector('.contact-form');
 if (contactForm) {
-    contactForm.action = 'https://formsubmit.co/xiaodan.dogn@uts.edu.au';
+    contactForm.action = 'https://formsubmit.co/xiaodan.dong@uts.edu.au';
     contactForm.method = 'POST';
 
     const addHiddenField = (name, value) => {
