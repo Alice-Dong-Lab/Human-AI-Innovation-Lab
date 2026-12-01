@@ -6,14 +6,39 @@
     <title>Human-AI Innovation Lab - University of Technology Sydney</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .nav-brand-link {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+        .nav-logo {
+            display: block;
+            width: 76px;
+            height: 76px;
+            object-fit: contain;
+        }
+        @media (max-width: 768px) {
+            .nav-logo {
+                width: 60px;
+                height: 60px;
+            }
+        }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
             <div class="nav-left">
-                <div class="nav-brand">Human-AI Innovation Lab</div>
-                <div class="nav-subtitle">Dr. Alice Dong</div>
+                <a class="nav-brand-link" href="index.html" aria-label="Human-AI Innovation Lab home">
+                    <img class="nav-logo" src="lablogo.png" alt="Human-AI Innovation Lab logo">
+                    <div>
+                        <div class="nav-brand">Human-AI Innovation Lab</div>
+                        <div class="nav-subtitle">Dr. Alice Dong</div>
+                    </div>
+                </a>
             </div>
             <ul class="nav-menu">
                 <li><a href="#home">Home</a></li>
